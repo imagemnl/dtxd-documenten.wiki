@@ -109,165 +109,106 @@ Gebied in Nederland waarbinnen getekend kan worden voor de Stedelijke Hitte-Eila
 
   
 
-Nadat je een gebied hebt getekend druk je op de Start knop om de analyse te starten. 
+13. Nadat je een gebied hebt getekend druk je op de Start knop om de analyse te starten. 
 
 Alle analyses zullen één voor één gedaan worden. Het is dus mogelijk dat je tijdelijk in een wachtrij staat. Gelukkig duurt het model niet al te lang waardoor er niet heel lang gewacht hoeft te worden.  
 
 Tijdens het wachten kan er al wel een nieuwe Digital Twin aangemaakt worden. 
 
-Rechtermuisknop op Digital Twins in de ribbon om dit te openen in een nieuwe tab. 
+14. Rechtermuisknop op Digital Twins in de ribbon om dit te openen in een nieuwe tab. 
+15. Maak een Nieuwe Digital Twin aan genaamd: Stedelijke Hitte-Eilanden 
+16. Stel de camera alvast in op de locatie waar je de Stedelijke Hitte-Eilanden analyse op hebt uitgevoerd.  
+17. Zodra het proces voltooid is voeg je het resultaat toe. Ga hiervoor naar: 
 
-Maak een Nieuwe Digital Twin aan genaamd: Stedelijke Hitte-Eilanden 
+* Laag Toevoegen > Geoprocessing lagen > WMS 
+* Selecteer Datatset > Zoek de naam van jouw analyse op 
+* Klik op toon meer opties en stel de dekking in op 50% 
+* Druk op Laag Toevoegen 
 
-Stel de camera alvast in op de locatie waar je de Stedelijke Hitte-Eilanden analyse op hebt uitgevoerd.  
+18. Sla de viewer weer op en bestudeer de resultaten van de analyse. 
 
-Zodra het proces voltooid is voeg je het resultaat toe. Ga hiervoor naar: 
 
-Laag Toevoegen > Geoprocessing lagen > WMS 
-
-Selecteer Datatset > Zoek de naam van jouw analyse op 
-
-Klik op toon meer opties en stel de dekking in op 50% 
-
-Druk op Laag Toevoegen 
-
-Sla de viewer weer op en bestudeer de resultaten van de analyse. 
-
- 
-
-Zettingsberekenigen van Deltares. 
+### Zettingsberekenigen van Deltares. 
 
 De laatste analyse die we gaan uitvoeren is een zettingsberekening van Deltares. Dit model gebruikt onder andere de data van het GeoTOP om voorspellingen te kunnen doen over verzakkingen in een gebied. 
 
-Maak weer een nieuwe Digital Twin genaamd: Zettingsberekening 
-
-Zoek de volgende locatie: Rijnenburg, Vleuten. Zoom daarna iets uit zodat je ongeveer onderstaand beeld hebt. Sla dan de camerapositie op! 
-
- 
+19. Maak weer een nieuwe Digital Twin genaamd: Zettingsberekening 
+20. Zoek de volgende locatie: Rijnenburg, Vleuten. Zoom daarna iets uit zodat je ongeveer onderstaand beeld hebt. Sla dan de camerapositie op! 
 
  
+<<screenshot>>
 
 Rijnenburg is een ontwikkelgebied bij Utrecht. Het gebied is aangewezen als locatie voor nieuwe natuurgebieden maar ook als locatie waar tussen de 22 en 25.000 woningen moeten komen. In dit gebied gaan we de zettingsberekening toepassen om te kijken waar de meeste verzakking gaat optreden. Die gebieden zouden namelijk meer geschikt voor natuurgebieden zijn dan voor woningbouw. 
 
-Ga naar laag toevoegen en selecteer de laag genereren tab. 
+21. Ga naar laag toevoegen en selecteer de laag genereren tab. 
 
-Kies hier de Deltares Atlans – Zettingsberekeningen 
+22. Kies hier de Deltares Atlans – Zettingsberekeningen 
 
-Geef de berekening een naam 
+23. Geef de berekening een naam 
 
-Vul vervolgens de parameters in. Voorbeeld: 
+24. Vul vervolgens de parameters in. Voorbeeld: 
 
-Grondwaterdiepte = -5 
+* Grondwaterdiepte = -5 
+* Dikte bedekking = 1.5 
+* Restzettingseis = 0.5 
 
-Dikte bedekking = 1.5 
-
-Restzettingseis = 0.5 
-
-Bij de opmaak kun je zelf nog de kleuren bepalen van de resultaten.  
-
-Teken nu een vorm in het gebied op de kaart. Dit is dus de regio die we zojuist hebben opgeslagen. 
-
-Wanneer je een gebied hebt ingetekend druk je op Laag genereren 
+25. Bij de opmaak kun je zelf nog de kleuren bepalen van de resultaten.  
+26. Teken nu een vorm in het gebied op de kaart. Dit is dus de regio die we zojuist hebben opgeslagen. 
+27. Wanneer je een gebied hebt ingetekend druk je op Laag genereren 
 
 Mogelijk moet je kort wachten. De Laag genereren knop zal een ‘loading’ teken tonen tijdens het processen en wachten. Wanneer de tekst weer in beeld komt dan is het model klaar. 
 
-Sla de viewer weer op! 
+28. Sla de viewer weer op! 
 
 Rechts in de layer tree staat nu een nieuwe groep met data. Hierin zitten drie lagen: Initiële daling (de eerste 3 jaar), resterende daling (de daaropvolgende 27 jaar) en een laag die aantoont of het voldoet aan de restzettingseis. 
 
-Bekijk de verschillende lagen. De bovenste in de groep is altijd de laag in beeld als deze aan staat. Zet alle lagen uit om ze vervolgens individueel aan te zetten en te kunnen bekijken.  
+29. Bekijk de verschillende lagen. De bovenste in de groep is altijd de laag in beeld als deze aan staat. Zet alle lagen uit om ze vervolgens individueel aan te zetten en te kunnen bekijken.  
 
-Op de kaart kun je op de voxels (100 bij 100m) klikken om de waarde van de daling in meters te kunnen bekijken. 
+30. Op de kaart kun je op de voxels (100 bij 100m) klikken om de waarde van de daling in meters te kunnen bekijken. 
 
-  
 
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-Opdracht 3: HxDR (3DNL) & Cyclomedia Street Smart + BIM 
+## Opdracht 3: HxDR (3DNL) & Cyclomedia Street Smart + BIM 
 
 In deze opdracht gaan we aan de slag met de data van Cyclomedia: 3DNL mesh data en de Street Smart panorama beelden. 
 
-Maak een nieuwe Digital Twin aan en geef deze weer een naam. 
-
-Zoek vervolgens naar een locatie naar keuze binnen Nederland en sla deze locatie op. (Gelieve wel een locatie met bebouwing en wegen) 
+1. Maak een nieuwe Digital Twin aan en geef deze weer een naam. 
+2. Zoek vervolgens naar een locatie naar keuze binnen Nederland en sla deze locatie op. (Gelieve wel een locatie met bebouwing en wegen) 
 
 We gaan de 3DNL data toevoegen vanuit de HxDR catalogus. HxDR is een cloud based visualisatie- en samenwerkingsplatform voor geografische data en services van Hexagon.  
 
-Selecteer in de HxDR catalogus. Er zal gevraagd worden om authenticatie. Vraag om gebruikersnaam en wachtwoord 
+3. Selecteer in de HxDR catalogus. Er zal gevraagd worden om authenticatie. Vraag om gebruikersnaam en wachtwoord. Vink hierna **Inloggegevens onthouden** aan. 
+4. Selecteer na het inloggen de laag **NOB24**. Er kan een kleine vertraging optreden bij het ophalen van de lijst met lagen. Geef deze laag de naam **Mesh 2024**.  
 
-Vink hierna Inloggegevens onthouden aan. 
-  
+5. Activeer de Cyclomedia Street Smart functionaliteit in het hulpmiddelen menu. Klik daarna op **Opslaan**. 
 
-Selecteer na het inloggen de laag NOB24. Er kan een kleine vertraging optreden bij het ophalen van de lijst met lagen. Geef deze laag de naam Mesh 2024.  
-
-  
-
-Activeer de Cyclomedia Street Smart functionaliteit in het hulpmiddelen menu. Klik daarna op Opslaan. 
-
-  
-
-Klik op de vierkant knop van Cyclomedia Street Smart in de viewer. Ook hier zal gevraagd worden om authenticatie. Vraag om gebruikersnaam en wachtwoord.
-
-Druk ook hier op Inloggegevens onthouden! 
+6. Klik op de vierkant knop van Cyclomedia Street Smart in de viewer. Ook hier zal gevraagd worden om authenticatie. Vraag om gebruikersnaam en wachtwoord. Druk ook hier op **Inloggegevens onthouden**! 
 
 De 3DNL Mesh van 2024 is nu geladen. Om de Street Smart punten te zien moet je ingezoomd zijn tot op een bepaald niveau. Dit is redelijk dichtbij straatniveau. Zoom je uit dan zullen de punten weer verdwijnen. In de layer tree rechts kun je dit zien aan de kleur van de tekst. Is de tekst grijs dan ben je te ver uitgezoomd. Als de tekst zwart is komen de punten in beeld. 
 
- 
+<<screenshot>>
 
-Zoom in naar een gebied naar keuze. Dit kan in heel Nederland zijn (er moeten natuurlijk wel wegen in de buurt zijn voor de Cyclorama’s). Sla dit gebied op voor de zekerheid (camera positie opslaan). 
+7. Zoom in naar een gebied naar keuze. Dit kan in heel Nederland zijn (er moeten natuurlijk wel wegen in de buurt zijn voor de Cyclorama’s). Sla dit gebied op voor de zekerheid (camera positie opslaan). 
 
-Klik op een punt om een Cyclorama te openen. Een nieuw venster zal zich openen bovenop de viewer waarin de Cyclorama’s te zien zijn.  
+8. Klik op een punt om een Cyclorama te openen. Een nieuw venster zal zich openen bovenop de viewer waarin de Cyclorama’s te zien zijn.  
 
-Beweeg voort door op andere Cyclorama punten te klikken en bekijk de beelden van meerdere jaargangen.  
+9. Beweeg voort door op andere Cyclorama punten te klikken en bekijk de beelden van meerdere jaargangen.  
 
 We gaan nu de 2024 meshdata van 3DNL vergelijken met andere data. Vooraf de waarschuwing dat dit mogelijk zwaar kan zijn afhankelijk van de specificaties van de laptop.  
 
-Zoek in het lijstje naar “NOB22” (Nederland 2022) of “NOB23” (Nederland 2023) en voeg er één van de twee toe. Let op, de laag laden is veel data, dus kan even duren, hoe verder ingezoomd op de kaart hoe sneller het gaat. 
+10. Zoek in het lijstje naar “NOB22” (Nederland 2022) of “NOB23” (Nederland 2023) en voeg er één van de twee toe. Let op, de laag laden is veel data, dus kan even duren, hoe verder ingezoomd op de kaart hoe sneller het gaat. 
 
-Een alternatief, en qua resources veiligere optie is om een 2D luchtfoto van hetzelfde jaar te pakken uit de PDOK Catalogus (WMTS) 
+11. Een alternatief, en qua resources veiligere optie is om een 2D luchtfoto van hetzelfde jaar te pakken uit de PDOK Catalogus (WMTS) 
 
-Ga naar het Jaarbeursplein in Utrecht en sla de cameralocatie op.  
+12. Ga naar het Jaarbeursplein in Utrecht en sla de cameralocatie op.  
 
-Zet bij de hulpmiddelen de vergelijken tool aan en sla je digital twin op.  
+13. Zet bij de hulpmiddelen de vergelijken tool aan en sla je digital twin op.  
 
 Met de vergelijk tool kunnen verschillende databronnen met elkaar worden vergeleken. Door middel van een slider kunnen twee lagen als het ware naast elkaar gezet worden om ze te vergelijken. Hierdoor is het niet nodig om lagen steeds uit en aan te moeten zetten in de layer tree om het andere beeld te krijgen. Op deze manier kunnen bijvoorbeeld luchtfoto’s van meerdere jaren naast elkaar gelegd worden, maar ook 3D data van bijvoorbeeld 3DNL kan zo vergelijken worden. 
 
 Er zijn twee workflows: 
-
-Vergelijking: Luchtfoto 2023 – NOB24 
-
-Vergelijking: NOB23 – NOB24 
-
-Voeg de 8cm RGB Luchtfoto van 2023 toe. Deze bevindt zich in de WMTS lagen van de PDOK Catalogus 
-
+|-------------------------------------|----------------------------|
+|Vergelijking: Luchtfoto 2023 – NOB24 |Vergelijking: NOB23 – NOB24 |
+|14. Voeg de 8cm RGB Luchtfoto van 2023 toe. Deze bevindt zich in de WMTS lagen van de PDOK Catalogus
 Ga naar de NOB24 laag in je data-lagen om een wijziging toe te passen. Klik op meer opties tonen om de hoogte aan te passen. Vul hier -43.5 in en druk op wijzigingen opslaan. 
 
 Activeer de vergelijken tool in de Hulpmiddelen groep. 
