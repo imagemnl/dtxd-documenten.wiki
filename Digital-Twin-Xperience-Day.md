@@ -221,14 +221,9 @@ Zoek vervolgens naar een locatie naar keuze binnen Nederland en sla deze locatie
 
 We gaan de 3DNL data toevoegen vanuit de HxDR catalogus. HxDR is een cloud based visualisatie- en samenwerkingsplatform voor geografische data en services van Hexagon.  
 
-Selecteer in de HxDR catalogus. Er zal gevraagd worden om authenticatie. Vul de volgende logingegevens in: 
-
-Gebruikersnaam: sales@imagem.nl  
-
-Wachtwoord: #ImagemXperienceDay2025* 
+Selecteer in de HxDR catalogus. Er zal gevraagd worden om authenticatie. Vraag om gebruikersnaam en wachtwoord 
 
 Vink hierna Inloggegevens onthouden aan. 
-
   
 
 Selecteer na het inloggen de laag NOB24. Er kan een kleine vertraging optreden bij het ophalen van de lijst met lagen. Geef deze laag de naam Mesh 2024.  
@@ -239,11 +234,7 @@ Activeer de Cyclomedia Street Smart functionaliteit in het hulpmiddelen menu. Kl
 
   
 
-Klik op de vierkant knop van Cyclomedia Street Smart in de viewer. Ook hier zal gevraagd worden om authenticatie. Vul deze in met de volgende gegevens: 
-
-Gebruikersnaam: sales@imagem.nl 
-
-Wachtwoord: %82#9nn=zDm(JwcP 
+Klik op de vierkant knop van Cyclomedia Street Smart in de viewer. Ook hier zal gevraagd worden om authenticatie. Vraag om gebruikersnaam en wachtwoord.
 
 Druk ook hier op Inloggegevens onthouden! 
 
